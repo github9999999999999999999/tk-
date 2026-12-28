@@ -1,0 +1,12 @@
+<resources>
+    <!-- 橙子：暖纸底，纯原生主题（不依赖 AppCompat） -->
+    <style name="AppTheme.Light" parent="@android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">#FDF6E7</item>
+        <item name="android:colorAccent">#8C2030</item>
+        <item name="android:statusBarColor">#FDF6E7</item>
+        <item name="android:navigationBarColor">#F7E7C7</item>
+        <item name="android:windowDrawsSystemBarBackgrounds">true</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowNoTitle">true</item>
+    </style>
+</resources>

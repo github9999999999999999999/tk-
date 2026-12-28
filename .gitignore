@@ -1,0 +1,22 @@
+# 构建产物
+build/
+app/build/
+.gradle/
+.kotlin/
+*.apk
+*.idsig
+*.aab
+
+# 本机配置与签名（绝不能提交）
+local.properties
+signing.properties
+*.jks
+*.keystore
+*.p12
+*.pem
+
+# IDE / 系统
+.idea/
+*.iml
+.DS_Store
+Thumbs.db
